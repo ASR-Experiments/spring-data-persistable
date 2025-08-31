@@ -24,6 +24,7 @@ public class EmployeeServiceImpl implements EmployeeService {
 
     @Override
     public Employee updateEmployee(Employee employee) {
+        employee.setIsNew(false);
         return employeeRepository.save(employee);
     }
 
